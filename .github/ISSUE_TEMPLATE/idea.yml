@@ -1,0 +1,16 @@
+name: Idea
+description: A page, block or option you would like
+labels: [idea]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you want to build?
+      description: The site or page you have in mind, and what is missing for it today.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example
+      description: A sketch, a screenshot or a link to something similar, if you have one.
