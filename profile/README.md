@@ -8,5 +8,6 @@ Free, open-source themes for [Bootstrap 6](https://getbootstrap.com/): plain HTM
 | [Vex](https://github.com/gb-themes/vex) | Company sites: services, case study, team, careers, blog | [Live demo](https://gb-themes.github.io/vex/) |
 | [Pelo](https://github.com/gb-themes/pelo) | Product sites: features, pricing, an app page, blog | [Live demo](https://gb-themes.github.io/pelo/) |
 | [Brio](https://github.com/gb-themes/brio) | Studios and portfolios: work, case study, services, blog | [Live demo](https://gb-themes.github.io/brio/) |
+| [Lede](https://github.com/gb-themes/lede) | Authors and books: book pages, events, shop, press kit, journal | [Live demo](https://gb-themes.github.io/lede/) |
 
 More themes are on the way. All are MIT licensed.
