@@ -5,5 +5,8 @@ Free, open-source themes for [Bootstrap 6](https://getbootstrap.com/): plain HTM
 | Theme | For | Demo |
 |---|---|---|
 | [Ion](https://github.com/gb-themes/ion) | Communities: clubs, neighbourhoods, forums, member sites | [Live demo](https://gb-themes.github.io/ion/) |
+| [Vex](https://github.com/gb-themes/vex) | Company sites: services, case study, team, careers, blog | [Live demo](https://gb-themes.github.io/vex/) |
+| [Pelo](https://github.com/gb-themes/pelo) | Product sites: features, pricing, an app page, blog | [Live demo](https://gb-themes.github.io/pelo/) |
+| [Brio](https://github.com/gb-themes/brio) | Studios and portfolios: work, case study, services, blog | [Live demo](https://gb-themes.github.io/brio/) |
 
 More themes are on the way. All are MIT licensed.
